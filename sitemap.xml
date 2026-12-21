@@ -2,15 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://marioscotellaro.com/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://marioscotellaro.com/articles/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://marioscotellaro.com/articles/pakistan-garments-volume.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://marioscotellaro.com/articles/eu-india-fta-signed.html</loc>
@@ -44,7 +50,7 @@
   </url>
   <url>
     <loc>https://marioscotellaro.com/articles/bangladesh-eu-two-headlines.html</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -116,7 +122,7 @@
   </url>
   <url>
     <loc>https://marioscotellaro.com/articles/pakistan-rmg-record.html</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
