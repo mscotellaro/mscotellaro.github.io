@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+if (location.hostname === 'mscotellaro.github.io') {
+  location.replace('https://marioscotellaro.com' + location.pathname + location.search + location.hash);
+}
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EU landed cost per garment | Mario Scotellaro</title>
+<meta name="description" content="Customs value, EU duty and landed cost per piece for cotton garments made in Bangladesh, India, Pakistan, Sri Lanka or Turkey, with the origin rule of each regime and India before and after the EU India agreement.">
+<link rel="canonical" href="https://marioscotellaro.com/tools/eu-landed-cost.html">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marioscotellaro.com/tools/eu-landed-cost.html">
+<meta property="og:title" content="EU landed cost per garment">
+<meta property="og:description" content="Customs value, EU duty and landed cost per piece for cotton garments made in Bangladesh, India, Pakistan, Sri Lanka or Turkey, with the origin rule of each regime and India before and after the EU India agreement.">
+<meta property="og:image" content="https://marioscotellaro.com/img/mario.jpg">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EU landed cost per garment">
+<meta name="twitter:description" content="Customs value, EU duty and landed cost per piece for cotton garments made in Bangladesh, India, Pakistan, Sri Lanka or Turkey, with the origin rule of each regime and India before and after the EU India agreement.">
+<meta name="twitter:image" content="https://marioscotellaro.com/img/mario.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "EU landed cost per garment",
+  "description": "Customs value, EU duty and landed cost per piece for cotton garments made in Bangladesh, India, Pakistan, Sri Lanka or Turkey, with the origin rule of each regime and India before and after the EU India agreement.",
+  "url": "https://marioscotellaro.com/tools/eu-landed-cost.html",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+  "dateModified": "2026-12-24",
+  "author": {"@type": "Person", "name": "Mario Scotellaro", "url": "https://marioscotellaro.com/"}
+}
+</script>
+
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="../favicon-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo"><a href="../index.html">MARIO <span>SCOTELLARO</span></a></div>
+    <nav>
+      <a href="../index.html#expertise">Expertise</a>
+      <a href="../index.html#services">Services</a>
+      <a href="../index.html#articles">Articles</a>
+      <a href="index.html">Tools</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section>
+  <div class="wrap narrow">
+    <a class="back-link" href="index.html">&larr; All tools</a>
+    <div class="article-meta">Calculator &middot; Data read on 23 December 2026</div>
+    <h1 class="article-title">EU landed cost per garment</h1>
+    <div class="prose">
+      <p>Customs value, EU duty and landed cost per piece for cotton garments made in Bangladesh, India, Pakistan, Sri Lanka or Turkey and imported into the EU. One country at a time: you enter your FOB price and freight, and the tool applies the regime the garment qualifies for, which depends on where the fabric is knitted or woven.</p>
+    </div>
+
+    <noscript><p class="tool-error">The calculator needs JavaScript to run.</p></noscript>
+
+    <form id="lc-form" class="tool-form" novalidate>
+      <div class="fields">
+        <div class="field">
+          <label for="lc-garment">Garment</label>
+          <select id="lc-garment"></select>
+        </div>
+        <div class="field">
+          <label for="lc-country">Made in</label>
+          <select id="lc-country"></select>
+        </div>
+        <div class="field wide">
+          <label for="lc-fabric">Fabric knitted or woven in</label>
+          <select id="lc-fabric"></select>
+        </div>
+        <div class="field">
+          <label for="lc-fob">FOB price, USD per piece</label>
+          <input id="lc-fob" type="number" inputmode="decimal" min="0" step="0.01">
+        </div>
+        <div class="field">
+          <label for="lc-transport">Transport</label>
+          <select id="lc-transport">
+            <option value="sea_container">Sea, container</option>
+            <option value="truck">Truck, from Turkey</option>
+            <option value="roro">Ro ro, from Turkey</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="lc-freight-mode">Freight entered</label>
+          <select id="lc-freight-mode">
+            <option value="per_piece">Per piece</option>
+            <option value="per_load">Per container or truck load</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="lc-freight" id="lc-freight-label">Freight to the EU border, USD per piece</label>
+          <input id="lc-freight" type="number" inputmode="decimal" min="0" step="0.01">
+        </div>
+        <div class="field" id="lc-pieces-field" hidden>
+          <label for="lc-pieces">Pieces per load</label>
+          <input id="lc-pieces" type="number" inputmode="numeric" min="1" step="1">
+          <span class="hint">Not sure? <a href="conversions.html#container-loading">Work it out from your carton size.</a></span>
+        </div>
+        <div class="field wide" id="lc-freight-ref" hidden></div>
+        <div class="field">
+          <label for="lc-ins-mode">Insurance</label>
+          <select id="lc-ins-mode">
+            <option value="none">None entered</option>
+            <option value="pct">% of FOB plus freight</option>
+            <option value="usd">Amount in USD</option>
+          </select>
+        </div>
+        <div class="field" id="lc-ins-value-field" hidden>
+          <label for="lc-ins-value" id="lc-ins-value-label">Insurance rate, % of FOB plus freight</label>
+          <input id="lc-ins-value" type="number" inputmode="decimal" min="0" step="0.01">
+        </div>
+        <div class="field">
+          <label for="lc-dest">Destination charges, EUR per piece</label>
+          <input id="lc-dest" type="number" inputmode="decimal" min="0" step="0.01">
+          <span class="hint">Optional: port handling, customs clearance, transport to your warehouse.</span>
+        </div>
+        <div class="field">
+          <label for="lc-fx">Exchange rate, USD per EUR</label>
+          <input id="lc-fx" type="number" inputmode="decimal" min="0" step="0.0001">
+          <span class="hint" id="lc-fx-hint"></span>
+        </div>
+      </div>
+      <div class="tool-actions">
+        <button type="submit" id="lc-submit" class="tool-button" disabled>Calculate</button>
+      </div>
+    </form>
+
+    <div id="lc-result" class="tool-result" aria-live="polite"></div>
+
+    <div class="tool-method">
+      <h2>How the calculation works</h2>
+      <div class="prose">
+        <p>EU duty is charged on the customs value: the FOB price plus freight and insurance to the EU border. The tool adds the freight and insurance you enter, converts the total to euro at the EU customs exchange rate of the month and applies the rate of the regime the garment qualifies for. Destination charges you enter are added after the duty. Import VAT is left out.</p>
+        <p>For India, Pakistan and Sri Lanka the regime depends on where the fabric is made. A garment sewn from fabric that does not meet the origin rule pays third country duty, even when it is cut and sewn in the country. For Bangladesh, cutting and sewing in the country is enough. Garments from Turkey enter under the customs union, with an A.TR movement certificate.</p>
+        <p>For India the result shows two columns: the rate today and the rate once the EU India agreement applies. The agreement is not yet in force, and its origin rule asks for fabric made in India or in the EU, with no cumulation with other South Asian countries.</p>
+        <p>Freight changes every week and depends on volume and contract, so the tool takes your own figure, per piece or per load. Under the freight field, a dated reference shows published carrier base rates where one exists. The rates cover cotton garments under the codes listed with each result; for other fibres or blends, check the code on <a href="https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en" target="_blank" rel="noopener">TARIC</a>.</p>
+        <p class="article-sources" id="lc-sources"></p>
+      </div>
+    </div>
+
+    <div class="related">
+      <h2>Related</h2>
+      <ul>
+        <li><a href="production-calendar.html">Production calendar 2027</a></li>
+        <li><a href="conversions.html">Fabric, yarn and container conversions</a></li>
+        <li><a href="../articles/eu-india-fta-signed.html">The EU and India signed their trade agreement. What it changes for apparel sourcing.</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Mario Scotellaro — Sourcing &amp; Production Specialist, Knit &amp; Woven. Based in Italy, working across South Asia and Turkey.</div>
+</footer>
+
+<script type="module" src="js/landed-cost-page.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8f969919fa0b476988417aad6d1c54cb"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

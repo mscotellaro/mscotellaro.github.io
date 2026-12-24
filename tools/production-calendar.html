@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+if (location.hostname === 'mscotellaro.github.io') {
+  location.replace('https://marioscotellaro.com' + location.pathname + location.search + location.hash);
+}
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Production calendar 2027 | Mario Scotellaro</title>
+<meta name="description" content="Public holidays, factory closures, monsoon and Chinese New Year in your 2027 production window in Bangladesh, India, Pakistan, Sri Lanka or Turkey, with working days lost, the ex factory date that follows and port to port transit.">
+<link rel="canonical" href="https://marioscotellaro.com/tools/production-calendar.html">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marioscotellaro.com/tools/production-calendar.html">
+<meta property="og:title" content="Production calendar 2027">
+<meta property="og:description" content="Public holidays, factory closures, monsoon and Chinese New Year in your 2027 production window in Bangladesh, India, Pakistan, Sri Lanka or Turkey, with working days lost, the ex factory date that follows and port to port transit.">
+<meta property="og:image" content="https://marioscotellaro.com/img/mario.jpg">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Production calendar 2027">
+<meta name="twitter:description" content="Public holidays, factory closures, monsoon and Chinese New Year in your 2027 production window in Bangladesh, India, Pakistan, Sri Lanka or Turkey, with working days lost, the ex factory date that follows and port to port transit.">
+<meta name="twitter:image" content="https://marioscotellaro.com/img/mario.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Production calendar 2027",
+  "description": "Public holidays, factory closures, monsoon and Chinese New Year in your 2027 production window in Bangladesh, India, Pakistan, Sri Lanka or Turkey, with working days lost, the ex factory date that follows and port to port transit.",
+  "url": "https://marioscotellaro.com/tools/production-calendar.html",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+  "dateModified": "2026-12-23",
+  "author": {"@type": "Person", "name": "Mario Scotellaro", "url": "https://marioscotellaro.com/"}
+}
+</script>
+
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="../favicon-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo"><a href="../index.html">MARIO <span>SCOTELLARO</span></a></div>
+    <nav>
+      <a href="../index.html#expertise">Expertise</a>
+      <a href="../index.html#services">Services</a>
+      <a href="../index.html#articles">Articles</a>
+      <a href="index.html">Tools</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section>
+  <div class="wrap narrow">
+    <a class="back-link" href="index.html">&larr; All tools</a>
+    <div class="article-meta">Planner &middot; Data read on 23 December 2026</div>
+    <h1 class="article-title">Production calendar 2027</h1>
+    <div class="prose">
+      <p>Public holidays, factory closures, monsoon and Chinese New Year in your production window, for orders made in Bangladesh, India, Pakistan, Sri Lanka or Turkey. Enter the order date and the lead time the factory quoted, or work back from the ex factory date you need: the tool counts the working days lost to closures and moves the date by the same amount.</p>
+    </div>
+
+    <noscript><p class="tool-error">The calendar needs JavaScript to run.</p></noscript>
+
+    <form id="pc-form" class="tool-form" novalidate>
+      <div class="fields">
+        <div class="field">
+          <label for="pc-country">Made in</label>
+          <select id="pc-country"></select>
+        </div>
+        <div class="field" id="pc-cluster-field" hidden>
+          <label for="pc-cluster">Production area</label>
+          <select id="pc-cluster"></select>
+        </div>
+        <div class="field" id="pc-state-field" hidden>
+          <label for="pc-state">State</label>
+          <select id="pc-state"></select>
+          <span class="hint">Each state has its own holiday list.</span>
+        </div>
+        <fieldset class="field wide choice">
+          <legend>Plan from</legend>
+          <label><input type="radio" name="pc-direction" id="pc-dir-order" value="from_order" checked> The order date</label>
+          <label><input type="radio" name="pc-direction" id="pc-dir-back" value="back_from_exfactory"> The ex factory date I need</label>
+        </fieldset>
+        <div class="field">
+          <label for="pc-date" id="pc-date-label">Order date</label>
+          <input id="pc-date" type="date" min="2026-10-01" max="2027-12-31">
+        </div>
+        <div class="field">
+          <label for="pc-days">Production lead time, calendar days</label>
+          <input id="pc-days" type="number" inputmode="numeric" min="1" max="365" step="1">
+          <span class="hint">From order to ex factory, as the factory quotes it.</span>
+        </div>
+        <div class="field">
+          <label for="pc-transport">Transport</label>
+          <select id="pc-transport">
+            <option value="sea_container">Sea, container</option>
+            <option value="truck">Truck, from Turkey</option>
+            <option value="roro">Ro ro, from Turkey</option>
+          </select>
+        </div>
+        <div class="field" id="pc-from-field">
+          <label for="pc-from">Port of loading</label>
+          <select id="pc-from"></select>
+        </div>
+        <div class="field" id="pc-to-field">
+          <label for="pc-to">Port of discharge</label>
+          <select id="pc-to"></select>
+        </div>
+        <div class="field">
+          <label for="pc-transit">Transit, days</label>
+          <input id="pc-transit" type="number" inputmode="numeric" min="0" max="120" step="1">
+          <span class="hint" id="pc-transit-hint"></span>
+        </div>
+      </div>
+      <div class="tool-actions">
+        <button type="submit" id="pc-submit" class="tool-button" disabled>Show the calendar</button>
+      </div>
+    </form>
+
+    <div id="pc-result" class="tool-result" aria-live="polite"></div>
+
+    <div class="tool-method">
+      <h2>How it counts</h2>
+      <div class="prose">
+        <p>The lead time is in calendar days, as factories quote it, so the weekly rest day is already inside it. The tool counts as lost only the days when factories stop: by law, or as a typical closure seen in practice, such as the two Eids in Bangladesh and Pakistan, Diwali in India, the Sinhala and Tamil New Year and Vesak in Sri Lanka and the two feasts in Turkey. A half day counts as half, and a closure that falls on the weekly rest day is not counted again. The ex factory date then moves by the same number of working days.</p>
+        <p>Public holidays of offices and banks appear on the calendar but are not counted, because many factories work on them. The same goes for the risk windows: worker shortages after long holidays, when workers who went home return over several weeks; the monsoon; and the slowdown of suppliers in China around the Spring Festival, which matters only if fabric, yarn or trims come from China. Their effect depends on each factory, so the tool shows them and leaves the judgement to you.</p>
+        <p>In India holidays follow state law, so the tool asks for the production area. Delhi NCR spans three states with different lists: choose one, or see all three. Dates of Islamic holidays depend on the moon and are marked as estimated. Pakistan had not published its 2027 list on 23 December 2026, so its dates follow the 2026 list.</p>
+        <p>Transit is port to port, from the published Maersk and MSC schedules read on 23 December 2026. The field shows the median of the sailings read for the port pair, leaving out sailings longer than 60 days; you can replace it with your own figure. For truck and ro ro from Turkey, enter your own transit time. Customs clearance and delivery to your warehouse are not included.</p>
+        <p class="article-sources" id="pc-sources"></p>
+      </div>
+    </div>
+
+    <div class="related">
+      <h2>Related</h2>
+      <ul>
+        <li><a href="eu-landed-cost.html">EU landed cost per garment</a></li>
+        <li><a href="conversions.html">Fabric, yarn and container conversions</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Mario Scotellaro — Sourcing &amp; Production Specialist, Knit &amp; Woven. Based in Italy, working across South Asia and Turkey.</div>
+</footer>
+
+<script type="module" src="js/production-calendar-page.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8f969919fa0b476988417aad6d1c54cb"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

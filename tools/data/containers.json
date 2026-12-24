@@ -1,0 +1,18 @@
+{
+  "version": "2026-12-24",
+  "containers": [
+    { "id": "20", "label": "20 ft", "internal_mm": { "l": 5898, "w": 2350, "h": 2390 }, "payload_kg": 28330, "capacity_m3": 33.1 },
+    { "id": "40", "label": "40 ft", "internal_mm": { "l": 12032, "w": 2350, "h": 2390 }, "payload_kg": 26840, "capacity_m3": 67.6 },
+    { "id": "40hc", "label": "40 ft high cube", "internal_mm": { "l": 12032, "w": 2350, "h": 2695 }, "payload_kg": 28800, "capacity_m3": 76.2 }
+  ],
+  "sources": [
+    {
+      "publisher": "Ocean Network Express",
+      "title": "Container Information, dry containers",
+      "url": "https://www.one-line.com/en/container-information",
+      "document_date": null,
+      "read_date": "2026-12-24"
+    }
+  ],
+  "caveat": "Individual containers may have different specifications."
+}

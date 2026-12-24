@@ -1,0 +1,59 @@
+{
+  "updated": "2026-12-23",
+  "notes": "Dated freight references shown under the buyer's freight field. They are not market indices and not quotes. Remove any reference older than three months. Sources and reading log: _Risorse/Sito_Web/_fonti_tools.md (not published).",
+  "caveat": "Base rate announced by one carrier. Market rates differ by volume, contract and season. Ask your forwarder for a quote.",
+  "sources": {
+    "HL_2026_12_15": {
+      "title": "Hapag-Lloyd CustomerNEWS: Shipping from India to North Europe and Mediterranean Sea? A price announcement is coming up",
+      "publisher": "Hapag-Lloyd",
+      "document_date": "2026-12-15",
+      "url": "https://www.hapag-lloyd.com/en/services-information/news/2026/12/shipping-from-india-to-north-europe-and-mediterranean-sea--a-pri.html",
+      "read_date": "2026-12-23",
+      "read_status": "primary page read in full"
+    },
+    "DREWRY_WCI_2026_12_17": {
+      "title": "Drewry World Container Index, assessment for Thursday 17 December 2026",
+      "publisher": "Drewry Supply Chain Advisors",
+      "document_date": "2026-12-17",
+      "url": "https://www.drewry.co.uk/supply-chain-advisors/world-container-index-assessed-by-drewry",
+      "read_date": "2026-12-23",
+      "read_status": "primary page read in full"
+    }
+  },
+  "carrier_base_rates": {
+    "type": "Base rate announced by a carrier",
+    "carrier": "Hapag-Lloyd",
+    "container": "40' dry",
+    "currency": "USD",
+    "unit": "per container",
+    "valid_from": "2027-01-15",
+    "valid_from_note": "For sailings starting 15 January 2027, until further notice.",
+    "excludes": "Bunker, security, terminal handling and peak season surcharges are extra, and local charges may apply.",
+    "source": "HL_2026_12_15",
+    "lanes": [
+      { "from_label": "Nhava Sheva or Mundra", "countries": ["IN"], "to_area": "north_europe", "to_label": "North Europe", "previous_usd": 2914, "usd": 3914 },
+      { "from_label": "Nhava Sheva or Mundra", "countries": ["IN"], "to_area": "med", "to_label": "Mediterranean and Black Sea", "previous_usd": 3302, "usd": 4302 },
+      { "from_label": "Ennore or Colombo", "countries": ["IN", "LK"], "to_area": "north_europe", "to_label": "North Europe", "previous_usd": 3714, "usd": 4714 },
+      { "from_label": "Ennore or Colombo", "countries": ["IN", "LK"], "to_area": "med", "to_label": "Mediterranean and Black Sea", "previous_usd": 4502, "usd": 5502 },
+      { "from_label": "Chittagong", "countries": ["BD"], "to_area": "north_europe", "to_label": "North Europe", "previous_usd": 4214, "usd": 5214 },
+      { "from_label": "Chittagong", "countries": ["BD"], "to_area": "med", "to_label": "Mediterranean and Black Sea", "previous_usd": 4752, "usd": 5752 }
+    ],
+    "not_covered": {
+      "PK": "No public carrier base rate found for Karachi. Enter your own freight.",
+      "TR": "No public reference. Enter your own freight for container, truck or ro ro."
+    }
+  },
+  "east_west_context": {
+    "label": "East West reference",
+    "note": "Spot rates from Shanghai, shown only as a market trend. They are not freight rates from South Asia.",
+    "container": "40'",
+    "currency": "USD",
+    "assessment_date": "2026-12-17",
+    "source": "DREWRY_WCI_2026_12_17",
+    "values": [
+      { "label": "World Container Index, composite", "usd": 4609, "weekly_change_pct": 6 },
+      { "label": "Shanghai to Rotterdam", "usd": 4869, "weekly_change_pct": 15 },
+      { "label": "Shanghai to Genoa", "usd": 6670, "weekly_change_pct": 15 }
+    ]
+  }
+}

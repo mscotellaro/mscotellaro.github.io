@@ -1,0 +1,249 @@
+{
+  "updated": "2026-12-23",
+  "notes": "EU import duty on cotton garments by origin and regime. Duty is charged on the customs value (CIF at the EU border). Import VAT is not included. Sources and reading log: _Risorse/Sito_Web/_fonti_tools.md (not published).",
+  "countries": [
+    { "code": "BD", "label": "Bangladesh" },
+    { "code": "IN", "label": "India" },
+    { "code": "PK", "label": "Pakistan" },
+    { "code": "LK", "label": "Sri Lanka" },
+    { "code": "TR", "label": "Turkey" }
+  ],
+  "fabric_origins": [
+    { "id": "local", "label": "Knitted or woven in the exporting country or in the EU" },
+    { "id": "cumulation", "label": "Knitted or woven in another South Asian GSP country (Bangladesh, Bhutan, India, Nepal, Pakistan, Sri Lanka)" },
+    { "id": "elsewhere", "label": "Knitted or woven elsewhere (for example China)" }
+  ],
+  "garments": [
+    {
+      "id": "tshirt_jersey",
+      "label": "Cotton jersey T-shirt",
+      "knit_or_woven": "knit",
+      "hs": [
+        { "code": "6109100010", "label": "T-shirts of cotton, knitted" }
+      ]
+    },
+    {
+      "id": "sweatshirt",
+      "label": "Cotton sweatshirt",
+      "knit_or_woven": "knit",
+      "hs": [
+        { "code": "6110209100", "label": "Jerseys, pullovers and similar of cotton, knitted, men's or boys'" },
+        { "code": "6110209900", "label": "Jerseys, pullovers and similar of cotton, knitted, women's or girls'" }
+      ]
+    },
+    {
+      "id": "fully_fashioned_knit",
+      "label": "Cotton fully fashioned sweater",
+      "knit_or_woven": "knit",
+      "hs": [
+        { "code": "6110209100", "label": "Jerseys, pullovers and similar of cotton, knitted, men's or boys'" },
+        { "code": "6110209900", "label": "Jerseys, pullovers and similar of cotton, knitted, women's or girls'" },
+        { "code": "6110201000", "label": "Lightweight fine knit roll, polo or turtle neck jumpers and pullovers of cotton" }
+      ]
+    },
+    {
+      "id": "woven_shirt",
+      "label": "Cotton woven shirt or blouse",
+      "knit_or_woven": "woven",
+      "hs": [
+        { "code": "6205200090", "label": "Men's or boys' shirts of cotton, woven" },
+        { "code": "6206300090", "label": "Women's or girls' blouses and shirts of cotton, woven" }
+      ]
+    },
+    {
+      "id": "woven_trousers",
+      "label": "Cotton woven trousers",
+      "knit_or_woven": "woven",
+      "hs": [
+        { "code": "6203423500", "label": "Men's or boys' trousers of cotton, woven, other than denim" },
+        { "code": "6204623990", "label": "Women's or girls' trousers of cotton, woven, other than denim" }
+      ]
+    },
+    {
+      "id": "denim_jeans",
+      "label": "Cotton denim jeans",
+      "knit_or_woven": "woven",
+      "hs": [
+        { "code": "6203423100", "label": "Men's or boys' trousers of cotton denim" },
+        { "code": "6204623190", "label": "Women's or girls' trousers of cotton denim" }
+      ]
+    },
+    {
+      "id": "woven_dress",
+      "label": "Cotton woven dress",
+      "knit_or_woven": "woven",
+      "hs": [
+        { "code": "6204420090", "label": "Women's or girls' dresses of cotton, woven" }
+      ]
+    },
+    {
+      "id": "knit_lounge_pants",
+      "label": "Cotton knitted lounge pants",
+      "knit_or_woven": "knit",
+      "hs": [
+        { "code": "6103420000", "label": "Men's or boys' trousers of cotton, knitted" },
+        { "code": "6104620000", "label": "Women's or girls' trousers of cotton, knitted" }
+      ]
+    }
+  ],
+  "rates": [
+    {
+      "country": "BD",
+      "hs": "all",
+      "regime": "gsp_eba",
+      "regime_label": "EU GSP, Everything But Arms",
+      "rate_pct": 0,
+      "scenarios": ["today"],
+      "valid_from": "2027-01-01",
+      "valid_to": null,
+      "origin_rule_id": "gsp_ldc",
+      "taric_url": "https://ec.europa.eu/taxation_customs/dds2/taric/measures.jsp?Lang=en&SimDate=20270102&Area=BD&Taric=6109100010&LangDescr=en&Domain=TARIC&ExpandAll=true&search_text=goods&Offset=0",
+      "read_on": "2026-12-23",
+      "note": "Bangladesh is due to leave the UN list of least developed countries on 24 November 2029. EU rules then keep EBA for a three year transition before removal, so 0% holds until at least late 2032."
+    },
+    {
+      "country": "IN",
+      "hs": "all",
+      "regime": "gsp_standard",
+      "regime_label": "EU GSP, standard arrangement",
+      "rate_pct": 9.6,
+      "scenarios": ["today", "after_fta"],
+      "valid_from": "2027-01-01",
+      "valid_to": null,
+      "origin_rule_id": "gsp_double",
+      "taric_url": "https://ec.europa.eu/taxation_customs/dds2/taric/measures.jsp?Lang=en&SimDate=20270102&Area=IN&Taric=6109100010&LangDescr=en&Domain=TARIC&ExpandAll=true&search_text=goods&Offset=0",
+      "read_on": "2026-12-23",
+      "note": "Once the EU India agreement applies, India keeps standard GSP until 1 January of the third calendar year after the date the agreement starts to apply. Until then GSP still covers garments that meet the GSP origin rule but not the agreement's rule, for example with fabric from Bangladesh or Sri Lanka."
+    },
+    {
+      "country": "IN",
+      "hs": "all",
+      "regime": "eu_india_fta",
+      "regime_label": "EU India trade agreement",
+      "rate_pct": 0,
+      "scenarios": ["after_fta"],
+      "valid_from": null,
+      "valid_to": null,
+      "origin_rule_id": "eu_india_fta",
+      "taric_url": null,
+      "read_on": "2026-12-23",
+      "note": "Duty free from entry into force for all apparel lines in chapters 61 and 62 (staging category A)."
+    },
+    {
+      "country": "PK",
+      "hs": "all",
+      "regime": "gsp_plus",
+      "regime_label": "EU GSP+",
+      "rate_pct": 0,
+      "scenarios": ["today"],
+      "valid_from": "2027-01-01",
+      "valid_to": null,
+      "guaranteed_until": "2028-12-31",
+      "origin_rule_id": "gsp_double",
+      "taric_url": "https://ec.europa.eu/taxation_customs/dds2/taric/measures.jsp?Lang=en&SimDate=20270102&Area=PK&Taric=6109100010&LangDescr=en&Domain=TARIC&ExpandAll=true&search_text=goods&Offset=0",
+      "read_on": "2026-12-23",
+      "note": "GSP+ is guaranteed until 31 December 2028. To keep it from 2029 the country must apply again before that date; GSP+ continues while the request is assessed."
+    },
+    {
+      "country": "LK",
+      "hs": "all",
+      "regime": "gsp_plus",
+      "regime_label": "EU GSP+",
+      "rate_pct": 0,
+      "scenarios": ["today"],
+      "valid_from": "2027-01-01",
+      "valid_to": null,
+      "guaranteed_until": "2028-12-31",
+      "origin_rule_id": "gsp_double",
+      "taric_url": "https://ec.europa.eu/taxation_customs/dds2/taric/measures.jsp?Lang=en&SimDate=20270102&Area=LK&Taric=6109100010&LangDescr=en&Domain=TARIC&ExpandAll=true&search_text=goods&Offset=0",
+      "read_on": "2026-12-23",
+      "note": "GSP+ is guaranteed until 31 December 2028. To keep it from 2029 the country must apply again before that date; GSP+ continues while the request is assessed."
+    },
+    {
+      "country": "TR",
+      "hs": "all",
+      "regime": "eu_tr_customs_union",
+      "regime_label": "EU Turkey customs union",
+      "rate_pct": 0,
+      "scenarios": ["today"],
+      "valid_from": "2006-01-01",
+      "valid_to": null,
+      "origin_rule_id": "eu_tr_customs_union",
+      "taric_url": "https://ec.europa.eu/taxation_customs/dds2/taric/measures.jsp?Lang=en&SimDate=20270102&Area=TR&Taric=6109100010&LangDescr=en&Domain=TARIC&ExpandAll=true&search_text=goods&Offset=0",
+      "read_on": "2026-12-23",
+      "note": null
+    },
+    {
+      "country": "*",
+      "hs": "all",
+      "regime": "mfn",
+      "regime_label": "Third country duty (MFN)",
+      "rate_pct": 12,
+      "scenarios": ["today", "after_fta"],
+      "valid_from": null,
+      "valid_to": null,
+      "origin_rule_id": "mfn",
+      "taric_url": "https://ec.europa.eu/taxation_customs/dds2/taric/measures.jsp?Lang=en&SimDate=20270102&Area=IN&Taric=6109100010&LangDescr=en&Domain=TARIC&ExpandAll=true&search_text=goods&Offset=0",
+      "read_on": "2026-12-23",
+      "note": "Applies when the garment does not meet the origin rule of a preferential regime, or the proof of origin is missing."
+    }
+  ],
+  "origin_rules": [
+    {
+      "id": "gsp_ldc",
+      "regime": "gsp_eba",
+      "plain_text": "Bangladesh (EBA): cutting and sewing in Bangladesh is enough, whatever the origin of the fabric.",
+      "fabric_ok": ["local", "cumulation", "elsewhere"],
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02015R2446-20261101",
+      "source_label": "Delegated Regulation (EU) 2015/2446, Annex 22-03, chapters 61 and 62",
+      "read_on": "2026-12-23"
+    },
+    {
+      "id": "gsp_double",
+      "regime": "gsp_standard, gsp_plus",
+      "plain_text": "India, Pakistan and Sri Lanka (GSP and GSP+): the fabric must be knitted or woven in the exporting country or in the EU, or in Bangladesh, Bhutan, India, Nepal, Pakistan or Sri Lanka under GSP regional cumulation, and the garment cut and sewn there. Woven garments also qualify when imported fabric is printed and finished in the exporting country, if the unprinted fabric is no more than 47.5% of the ex works price.",
+      "cumulation_note": "Sewing on buttons or labels, hemming or ironing alone is not enough to make the garment originate in the sewing country.",
+      "fabric_ok": ["local", "cumulation"],
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02015R2446-20261101",
+      "source_label": "Delegated Regulation (EU) 2015/2446, Articles 53 to 55, Annexes 22-03 and 22-05",
+      "read_on": "2026-12-23"
+    },
+    {
+      "id": "eu_india_fta",
+      "regime": "eu_india_fta",
+      "plain_text": "India under the EU India agreement: the fabric must be knitted or woven in India or in the EU, and the garment cut and sewn in India. Woven garments also qualify when imported fabric is printed in India before cutting and sewing. There is no cumulation with other South Asian countries.",
+      "fabric_ok": ["local"],
+      "source_url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements/text-agreements_en",
+      "source_label": "EU India agreement, Chapter 3 and Annex 3-B (texts subject to legal revision)",
+      "read_on": "2026-12-23"
+    },
+    {
+      "id": "eu_tr_customs_union",
+      "regime": "eu_tr_customs_union",
+      "plain_text": "Turkey (customs union): no EU duty on garments in free circulation in Turkey, shipped directly with an A.TR movement certificate. Imported fabric is fine once Turkish import duties on it have been paid, at import or at the latest when the garments are exported.",
+      "fabric_ok": ["local", "cumulation", "elsewhere"],
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22006D0646",
+      "source_label": "Decision No 1/95 of the EC Turkey Association Council, Article 3; Decision No 1/2006 of the EC Turkey Customs Cooperation Committee",
+      "read_on": "2026-12-23"
+    },
+    {
+      "id": "mfn",
+      "regime": "mfn",
+      "plain_text": "Third country duty: no origin condition.",
+      "fabric_ok": ["local", "cumulation", "elsewhere"],
+      "source_url": "https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en",
+      "source_label": "TARIC",
+      "read_on": "2026-12-23"
+    }
+  ],
+  "knit_note": "Fully fashioned: panels knitted to shape and linked in the exporting country follow the rule above. Whole garment knitting in one piece follows a different rule.",
+  "fx": {
+    "usd_eur": 1.0968,
+    "month": "2026-12",
+    "rule": "EU customs rate for the month: ECB rate published on the second last Wednesday of the previous month (Article 146, Implementing Regulation (EU) 2015/2447).",
+    "ecb_date": "2026-11-18",
+    "next": { "usd_eur": 1.0678, "month": "2027-01", "ecb_date": "2026-12-23", "status": "expected, customs table not yet published" },
+    "source_url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
+    "read_on": "2026-12-23"
+  }
+}
