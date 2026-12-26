@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+if (location.hostname === 'mscotellaro.github.io') {
+  location.replace('https://marioscotellaro.com' + location.pathname + location.search + location.hash);
+}
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fabric, yarn and container conversions | Mario Scotellaro</title>
+<meta name="description" content="Convert fabric weight between gsm and oz per square yard, yarn count between Ne, Nm, tex, dtex and denier, and count how many cartons and pieces fit in a 20 ft, 40 ft or high cube container.">
+<link rel="canonical" href="https://marioscotellaro.com/tools/conversions.html">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marioscotellaro.com/tools/conversions.html">
+<meta property="og:title" content="Fabric, yarn and container conversions">
+<meta property="og:description" content="Convert fabric weight between gsm and oz per square yard, yarn count between Ne, Nm, tex, dtex and denier, and count how many cartons and pieces fit in a 20 ft, 40 ft or high cube container.">
+<meta property="og:image" content="https://marioscotellaro.com/img/mario.jpg">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fabric, yarn and container conversions">
+<meta name="twitter:description" content="Convert fabric weight between gsm and oz per square yard, yarn count between Ne, Nm, tex, dtex and denier, and count how many cartons and pieces fit in a 20 ft, 40 ft or high cube container.">
+<meta name="twitter:image" content="https://marioscotellaro.com/img/mario.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Fabric, yarn and container conversions",
+  "description": "Convert fabric weight between gsm and oz per square yard, yarn count between Ne, Nm, tex, dtex and denier, and count how many cartons and pieces fit in a 20 ft, 40 ft or high cube container.",
+  "url": "https://marioscotellaro.com/tools/conversions.html",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+  "dateModified": "2026-12-24",
+  "author": {"@type": "Person", "name": "Mario Scotellaro", "url": "https://marioscotellaro.com/"}
+}
+</script>
+
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="../favicon-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo"><a href="../index.html">MARIO <span>SCOTELLARO</span></a></div>
+    <nav>
+      <a href="../index.html#expertise">Expertise</a>
+      <a href="../index.html#services">Services</a>
+      <a href="../index.html#articles">Articles</a>
+      <a href="index.html">Tools</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section>
+  <div class="wrap narrow">
+    <a class="back-link" href="index.html">&larr; All tools</a>
+    <div class="article-meta">Converter &middot; Container data read on 24 December 2026</div>
+    <h1 class="article-title">Fabric, yarn and container conversions</h1>
+    <div class="prose">
+      <p>Fabric weight, yarn count and how many cartons fit in a container. Results update as you type. Nothing you enter is sent or stored.</p>
+      <p>Go to: <a href="#fabric-weight">Fabric weight</a> &middot; <a href="#yarn-count">Yarn count</a> &middot; <a href="#container-loading">Container loading</a></p>
+    </div>
+
+    <noscript><p class="tool-error">The conversions need JavaScript to run.</p></noscript>
+
+    <div class="tool-block" id="fabric-weight">
+      <h2>Fabric weight</h2>
+      <form id="fw-form" class="tool-form" novalidate autocomplete="off">
+        <p class="tool-example">Example values, replace them with yours.</p>
+        <div class="fields">
+          <div class="field">
+            <label for="fw-value">Fabric weight</label>
+            <input id="fw-value" type="number" inputmode="decimal" min="0" step="any" value="180">
+          </div>
+          <div class="field">
+            <label for="fw-unit">Unit of the weight</label>
+            <select id="fw-unit">
+              <option value="gsm">gsm, grams per square metre</option>
+              <option value="ozyd2">oz per square yard</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fw-width">Fabric width</label>
+            <input id="fw-width" type="number" inputmode="decimal" min="0" step="any" value="180">
+            <span class="hint">Optional. Usable width. For tubular fabric, enter twice the flat width.</span>
+          </div>
+          <div class="field">
+            <label for="fw-width-unit">Unit of the width</label>
+            <select id="fw-width-unit">
+              <option value="cm">cm</option>
+              <option value="in">inches</option>
+            </select>
+          </div>
+        </div>
+      </form>
+      <div id="fw-result" class="tool-result" aria-live="polite"></div>
+    </div>
+
+    <div class="tool-block" id="yarn-count">
+      <h2>Yarn count</h2>
+      <form id="yc-form" class="tool-form" novalidate autocomplete="off">
+        <p class="tool-example">Example values, replace them with yours.</p>
+        <div class="fields">
+          <div class="field">
+            <label for="yc-value">Count of the single yarn</label>
+            <input id="yc-value" type="number" inputmode="decimal" min="0" step="any" value="30">
+          </div>
+          <div class="field">
+            <label for="yc-system">System</label>
+            <select id="yc-system">
+              <option value="ne">Cotton count, Ne</option>
+              <option value="nm">Metric count, Nm</option>
+              <option value="tex">Tex</option>
+              <option value="dtex">Dtex</option>
+              <option value="den">Denier</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="yc-plies">Number of plies</label>
+            <input id="yc-plies" type="number" inputmode="numeric" min="1" step="1" value="1">
+            <span class="hint">For a yarn written 30/2 or 2/30, enter 30 and 2.</span>
+          </div>
+        </div>
+      </form>
+      <div id="yc-result" class="tool-result" aria-live="polite"></div>
+    </div>
+
+    <div class="tool-block" id="container-loading">
+      <h2>Container loading</h2>
+      <form id="cl-form" class="tool-form" novalidate autocomplete="off">
+        <p class="tool-example">Example values, replace them with yours. Outside measures of the carton.</p>
+        <div class="fields">
+          <div class="field">
+            <label for="cl-l">Carton length, cm</label>
+            <input id="cl-l" type="number" inputmode="decimal" min="0" step="any" value="60">
+          </div>
+          <div class="field">
+            <label for="cl-w">Carton width, cm</label>
+            <input id="cl-w" type="number" inputmode="decimal" min="0" step="any" value="40">
+          </div>
+          <div class="field">
+            <label for="cl-h">Carton height, cm</label>
+            <input id="cl-h" type="number" inputmode="decimal" min="0" step="any" value="40">
+          </div>
+          <div class="field">
+            <label for="cl-pieces">Pieces per carton</label>
+            <input id="cl-pieces" type="number" inputmode="numeric" min="1" step="1" value="60">
+          </div>
+          <div class="field">
+            <label for="cl-kg">Gross weight per carton, kg</label>
+            <input id="cl-kg" type="number" inputmode="decimal" min="0" step="any" value="12">
+            <span class="hint">Optional, needed to check the weight limit.</span>
+          </div>
+          <div class="field">
+            <label for="cl-free">Space kept free, %</label>
+            <input id="cl-free" type="number" inputmode="decimal" min="0" max="99" step="any" value="0">
+            <span class="hint">At 0 the result is a theoretical maximum. Raise it to match your own loads.</span>
+          </div>
+          <details class="tool-reference field wide" id="cl-reference">
+            <summary>Container measures and payload</summary>
+            <p id="cl-containers-note"></p>
+            <div id="cl-containers"></div>
+          </details>
+        </div>
+      </form>
+      <div id="cl-result" class="tool-result" aria-live="polite"></div>
+    </div>
+
+    <div class="tool-note">
+      <p>Indicative calculations. Confirm the load with your forwarder before booking.</p>
+      <p>Planning an order? <a href="../index.html#contact">Write to me.</a></p>
+    </div>
+
+    <div class="tool-method">
+      <h2>How it is calculated</h2>
+      <div class="prose">
+        <p>Fabric weight and yarn count are worked out from the exact definitions of the pound, 453.59237 g, and the yard, 0.9144 m, with no rounding before the result you see.</p>
+        <p>Ne and Nm measure length per weight, so a higher number is a finer yarn, and plying divides the count. Tex, dtex and denier measure weight per length, so a higher number is a heavier yarn, and plying multiplies it.</p>
+        <p>The container count places whole cartons, which gives a lower and more realistic figure than dividing the volume of the container by the volume of a carton. Cartons stay upright and turn only on the floor, with no pallets, in up to two blocks per layer. Other loading patterns can give a different number, and the door opening is not checked.</p>
+        <p>The payload is that of the container. Road weight limits vary by country and can be lower.</p>
+        <p class="article-sources">Sources: <a href="https://store.astm.org/d2260-03r13.html" target="_blank" rel="noopener">ASTM D2260, 2013 edition, yarn count conversions</a> &middot; <a href="https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8" target="_blank" rel="noopener">NIST SP 811, appendix B.8</a> &middot; <a href="https://www.coats.com/de/info-hub/thread-numbering/" target="_blank" rel="noopener">Coats, Thread Numbering</a> &middot; <a href="https://www.maersk.com/support/faqs/cargo-weight-limit" target="_blank" rel="noopener">Maersk, cargo weight limits</a><span id="cv-container-source"></span></p>
+      </div>
+    </div>
+
+    <div class="related">
+      <h2>Related</h2>
+      <ul>
+        <li><a href="eu-landed-cost.html">EU landed cost per garment</a></li>
+        <li><a href="production-calendar.html">Production calendar 2027</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Mario Scotellaro — Sourcing &amp; Production Specialist, Knit &amp; Woven. Based in Italy, working across South Asia and Turkey.</div>
+</footer>
+
+<script type="module" src="js/conversions-page.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8f969919fa0b476988417aad6d1c54cb"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
